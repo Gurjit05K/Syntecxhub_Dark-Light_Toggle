@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark/Light Mode Toggle</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Theme Toggle</h1>
+            <p>Toggle between dark and light modes with smooth transitions</p>
+        </header>
+        
+        <main>
+            <div class="toggle-container">
+                <label class="toggle-label">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="toggle-slider">
+                        <span class="toggle-icons">
+                            <i class="fas fa-sun"></i>
+                            <i class="fas fa-moon"></i>
+                        </span>
+                    </span>
+                </label>
+                <p class="toggle-status">Current mode: <span id="current-mode">Light</span></p>
+            </div>
+            
+            <div class="content">
+                
+                <div class="card">
+                    <h2><i class="fas fa-cog"></i> Features</h2>
+                    <ul>
+                        <li>Creative toggle switch with icons</li>
+                        <li>Preference saved in localStorage</li>
+                        <li>Fully responsive design</li>
+                    </ul>
+                </div>
+                
+            </div>
+        </main>
+        
+        <footer>
+            <p>Dark/Light Mode Toggle • Made with ♡ HTML CSS JavaScript</p>
+            <p>&copy; 2025 Gurjit Kaur | All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
